@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f4f6; color: #1f2937; }
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.app-header { padding: 16px 24px; background: white; border-bottom: 1px solid #e5e7eb; }
+.app-title { margin: 0; font-size: 20px; }
+.app-main { padding: 24px; flex: 1; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1200px; margin: 0 auto; }
+.column { background: #e5e7eb; border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-height: 200px; }
+.column-header { display: flex; justify-content: space-between; align-items: center; }
+.column-title { margin: 0; font-size: 14px; color: #374151; }
+.column-count { background: #9ca3af; color: white; padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+.column-body { display: flex; flex-direction: column; gap: 8px; min-height: 80px; }
+.card { background: white; padding: 10px 12px; border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.08); cursor: grab; }
+.card-title { font-size: 14px; font-weight: 500; }
+.card-rank { font-size: 11px; color: #9ca3af; margin-top: 4px; }
+.add-card { background: transparent; border: 1px dashed #9ca3af; padding: 8px; border-radius: 4px; cursor: pointer; font-size: 13px; color: #6b7280; }
+.drag-overlay { background: white; padding: 10px 12px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); font-size: 14px; }
