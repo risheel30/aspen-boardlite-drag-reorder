@@ -70,7 +70,7 @@ export default function Board() {
     const fromCard = cardLookup[active.id]
     if (!fromCard) return
     const nextRank = rankBetween(targetCards, insertAt)
-    reorder.mutate({ cardId: fromCard.id, rank: nextRank, columnId: activeColumn })
+    reorder.mutate({ cardId: fromCard.id, rank: nextRank, columnId: overColumn })
   }
 
   const onDragEnd = (event) => {

@@ -26,7 +26,7 @@ export const useReorderCardMutation = () => {
   const queryClient = useQueryClient()
 
   return useMutation({
-    mutationFn: ({ cardId, rank, columnId }) => patchCard({ cardId, rank, columnId }),
+    mutationFn: ({ cardId, rank }) => patchCard({ cardId, rank }),
 
     onMutate: async ({ cardId, rank, columnId }) => {
       await queryClient.cancelQueries({ queryKey: BOARD_KEY })
